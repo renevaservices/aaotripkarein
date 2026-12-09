@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://renevaservices.github.io/aaotripkarein/sitemap.xml
